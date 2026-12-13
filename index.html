@@ -3,46 +3,158 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre Mim - Juliza Gnoatto</title>
+    <title>Juliza Gnoatto | Desenvolvedora Full Stack</title>
+    <meta name="description" content="Juliza Gnoatto, desenvolvedora full stack: TypeScript, Python, APIs REST e IA.">
 
-    <!-- Link para o arquivo CSS dentro da pasta css -->
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Cabeçalho com menu fixo -->
-    <header>
-        <nav>
+    <!-- Cabeçalho fixo -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#inicio" class="logo">juliza<span>.dev</span></a>
             <ul class="menu">
-                <li><a href="index.html" class="active">Sobre mim</a></li>
-                <li><a href="formacao.html">Formação</a></li>
-                <li><a href="portfolio.html">Portfólio</a></li>
-                <li><a href="contato.html">Contato</a></li>
+                <li><a href="#destaques">Destaques</a></li>
+                <li><a href="#experiencia">Experiência</a></li>
+                <li><a href="#stack">Stack</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#contato">Contato</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Conteúdo principal da página -->
     <main>
-        <section>
-            <h1>Juliza Gnoatto</h1>
-            <p><strong>Desenvolvedora Full Stack</strong> | TypeScript · Python · APIs REST · IA</p>
-            <p>Desenvolvedora full stack com mais de 5 anos de experiência em APIs REST, integrações bancárias e de e-commerce, banco de dados e aplicações mobile (Flutter, Swift, Kotlin). Hoje direciono minha carreira para desenvolvimento web e IA, com TypeScript, Node.js, React e Python.</p>
+        <!-- Topo -->
+        <section id="inicio" class="hero container">
+            <div class="hero-text">
+                <p class="hero-hello">&gt; olá, eu sou</p>
+                <h1>Juliza Gnoatto</h1>
+                <p class="hero-role">Desenvolvedora Full Stack · TypeScript · Python · IA</p>
+                <p class="hero-summary">Mais de 5 anos construindo APIs REST, integrações bancárias e de e-commerce e aplicações mobile. Hoje direciono minha carreira para desenvolvimento web e IA.</p>
+                <div class="buttons">
+                    <a class="btn btn-primary" href="https://www.linkedin.com/in/juliza-gnoatto" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="btn" href="https://github.com/Juli2702" target="_blank" rel="noopener">GitHub</a>
+                    <a class="btn" href="#contato">Contato</a>
+                </div>
+                <p class="hero-note">Aberta a vagas remotas, inclusive internacionais · Português, English, Español</p>
+            </div>
+            <div class="hero-photo">
+                <img src="https://github.com/Juli2702.png" alt="Foto de Juliza Gnoatto">
+            </div>
+        </section>
 
-            <h2>Destaques</h2>
-            <ul>
-                <li>Planejei e conduzi a migração da comunicação de um sistema corporativo para REST, centralizando o tratamento de erros em mais de mil arquivos. Usei Claude Code para acelerar a implementação e reduzi o prazo estimado de 6 meses para 2 semanas.</li>
-                <li>Implementei a API de geração de Pix e as integrações bancárias com o Bradesco.</li>
-                <li>Participei da reestruturação do licenciamento de um ERP, substituindo uma chave binária de 64 posições por uma estrutura em JSON em desktop, APIs e mobile.</li>
-            </ul>
+        <!-- Destaques -->
+        <section id="destaques" class="section container">
+            <p class="label">01 · destaques</p>
+            <h2 class="section-title">O que já entreguei</h2>
+            <div class="grid">
+                <article class="card">
+                    <p class="card-number">6 meses → 2 semanas</p>
+                    <h3>Migração para REST com IA</h3>
+                    <p>Planejei e conduzi a migração da comunicação de um sistema corporativo, centralizando o tratamento de erros em mais de mil arquivos, com Claude Code.</p>
+                </article>
+                <article class="card">
+                    <p class="card-number">Pix</p>
+                    <h3>Integração bancária Bradesco</h3>
+                    <p>Implementei a API de geração de Pix e as integrações bancárias, incluindo boletos de cobrança, dentro do ERP corporativo.</p>
+                </article>
+                <article class="card">
+                    <p class="card-number">64 bits → JSON</p>
+                    <h3>Licenciamento de ERP</h3>
+                    <p>Participei da troca da chave binária que limitava módulos por uma estrutura em JSON, em desktop, APIs e mobile.</p>
+                </article>
+            </div>
+        </section>
 
-            <p>Estudante de Engenharia de Software na UNINTER (previsão 2028). Aberta a oportunidades remotas, inclusive internacionais.</p>
-            <p>Nos momentos de lazer, gosto de explorar novas tecnologias, assistir séries e me inspirar em boas interfaces e experiências digitais.</p>
+        <!-- Experiência -->
+        <section id="experiencia" class="section container">
+            <p class="label">02 · experiência</p>
+            <h2 class="section-title">Onde trabalhei</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <p class="date">06/2025 – atual</p>
+                    <h3>Desenvolvedora Full Stack · <span>CTA Continental Tobaccos Alliance</span></h3>
+                    <p>ERP corporativo em Delphi e SQL Server: migração para REST com IA, API de Pix e integrações bancárias.</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="date">04/2024 – 05/2025</p>
+                    <h3>Desenvolvedora Mobile (Flutter) · <span>CantuStange Software</span></h3>
+                    <p>Modernização do ERP de Delphi para Flutter e APIs REST para os aplicativos.</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="date">09/2023 – 12/2023</p>
+                    <h3>Analista de Implementação Mobile · <span>CAF</span></h3>
+                    <p>Integração de SDKs mobile com clientes B2B e parceiros internacionais, em inglês.</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="date">11/2022 – 05/2023</p>
+                    <h3>Desenvolvedora iOS · <span>Nelogica</span></h3>
+                    <p>Plataformas de trading em tempo real em Swift; migração de Delphi e Kotlin.</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="date">06/2021 – 11/2022</p>
+                    <h3>Programadora Júnior – Integrações · <span>Cantú &amp; Stange</span></h3>
+                    <p>Integrações de lojas virtuais via APIs REST e licenciamento do ERP em JSON.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stack -->
+        <section id="stack" class="section container">
+            <p class="label">03 · stack</p>
+            <h2 class="section-title">Tecnologias</h2>
+            <div class="grid">
+                <div class="card stack-card">
+                    <h3>Linguagens</h3>
+                    <p>TypeScript · JavaScript · Python · SQL · Dart · Swift · Kotlin · Delphi</p>
+                </div>
+                <div class="card stack-card">
+                    <h3>Back-end e IA</h3>
+                    <p>APIs REST · JSON · SOAP · Pix · LLMs · RAG · Claude Code</p>
+                </div>
+                <div class="card stack-card">
+                    <h3>Dados e mobile</h3>
+                    <p>SQL Server · MySQL · PostgreSQL · MongoDB · Flutter · SwiftUI</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formação e certificações -->
+        <section id="formacao" class="section container two-columns">
+            <div class="item-list">
+                <p class="label">04 · formação</p>
+                <h2 class="section-title">Formação</h2>
+                <p><strong>Bacharelado em Engenharia de Software</strong><br><span>UNINTER · 2024 – 2028</span></p>
+                <p><strong>Técnico em Informática</strong><br><span>IFSUL · 2016 – 2019 · Premiação na JIC 2019</span></p>
+            </div>
+            <div class="item-list">
+                <p class="label">05 · certificações</p>
+                <h2 class="section-title">Certificações</h2>
+                <p><strong>Introdução à Inteligência Artificial</strong><br><span>Rocketseat · 2026</span></p>
+                <p><strong>EF SET English C2 Proficient</strong><br><span>EF SET · 2023</span></p>
+                <p><strong>Google Cloud Computing Foundations</strong><br><span>Google Cloud · 2022</span></p>
+            </div>
         </section>
     </main>
 
-    <!-- Rodapé padrão -->
-    <footer>
-        <p>© 2026 Juliza Gnoatto</p>
-    </footer>
+    <!-- Contato -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <p class="label">06 · contato</p>
+            <h2>Vamos conversar?</h2>
+            <p class="contact-text">Estou aberta a vagas de desenvolvimento full stack, back-end e IA, remotas no Brasil ou no exterior.</p>
+            <div class="buttons">
+                <a class="btn btn-primary" href="https://www.linkedin.com/in/juliza-gnoatto" target="_blank" rel="noopener">Falar no LinkedIn</a>
+                <a class="btn" href="https://github.com/Juli2702" target="_blank" rel="noopener">Ver GitHub</a>
+            </div>
+            <p class="footer">© 2026 Juliza Gnoatto</p>
+        </div>
+    </section>
 </body>
 </html>
