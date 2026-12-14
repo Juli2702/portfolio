@@ -217,6 +217,14 @@ p { margin: 0; }
     gap: 12px;
 }
 
+.card .card-number {
+    font-family: var(--font-title);
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.15;
+}
+
 .card h3 { font-size: 18px; }
 
 .card p,
@@ -224,14 +232,6 @@ p { margin: 0; }
     font-size: 15px;
     line-height: 1.6;
     color: var(--muted);
-}
-
-.card .card-number {
-    font-family: var(--font-title);
-    font-size: 36px;
-    font-weight: 700;
-    color: var(--accent);
-    line-height: 1.15;
 }
 
 /* Linha do tempo */
@@ -264,7 +264,7 @@ p { margin: 0; }
     color: var(--text-soft);
 }
 
-.card.stack-card p {
+.stack-card p {
     font-family: var(--font-code);
     font-size: 14px;
     line-height: 1.9;
@@ -288,13 +288,6 @@ p { margin: 0; }
     font-size: 16px;
     line-height: 1.6;
 }
-
-.item-list p.label {
-    font-size: 13px;
-    margin-bottom: 0;
-}
-
-.item-list .section-title { margin-bottom: 8px; }
 
 .item-list span { color: var(--muted); }
 
@@ -341,4 +334,147 @@ p { margin: 0; }
     .hero-photo img { width: 200px; height: 200px; }
     .section-title { font-size: 30px; }
     .two-columns { grid-template-columns: 1fr; }
+}
+
+/* Currículo no menu */
+.menu .menu-cv {
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    padding: 6px 12px;
+}
+
+/* Números */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 0;
+    margin-bottom: 40px;
+}
+
+.stat {
+    background: var(--surface);
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.stat-number {
+    font-family: var(--font-title);
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.1;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* Decisões técnicas */
+.section-intro {
+    font-size: 17px;
+    color: var(--muted);
+    margin: -16px 0 32px;
+    max-width: 640px;
+}
+
+.decisions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.decision {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
+    border-radius: 16px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.decision-tag {
+    font-family: var(--font-code);
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.decision h3 { font-size: 20px; }
+
+.decision dl { margin: 0; display: flex; flex-direction: column; gap: 4px; }
+
+.decision dt {
+    font-family: var(--font-code);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    margin-top: 8px;
+}
+
+.decision dd {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-soft);
+}
+
+/* Tags */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 4px 0 0;
+    padding: 0;
+}
+
+.tags li {
+    font-family: var(--font-code);
+    font-size: 12px;
+    color: var(--accent);
+    background: rgba(45, 212, 191, 0.08);
+    border: 1px solid rgba(45, 212, 191, 0.25);
+    border-radius: 999px;
+    padding: 4px 10px;
+}
+
+.decision .tags { margin-top: auto; padding-top: 8px; }
+
+/* Linha do tempo com marcadores */
+.timeline-item { position: relative; }
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -36px;
+    top: 4px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 2px solid var(--accent);
+}
+
+.timeline-item:first-child::before { background: var(--accent); }
+
+/* Projetos */
+.card-link {
+    margin-top: auto;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .stat-number { font-size: 32px; }
 }
